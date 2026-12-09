@@ -109,7 +109,7 @@ export const LEAF_DISEASES_DB = [
     dosageRate: '3.0 g / Litre of water',
     sprayStage: 'Delayed Dormancy / Swollen Bud Stage (Before bud swell break)',
     mixingNotice: 'Once symptoms appear on leaves, chemical cure is ineffective for current foliage; protect new flushes.',
-    image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Taphrina_deformans_on_peach_leaves.jpg/800px-Taphrina_deformans_on_peach_leaves.jpg',
+    image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC6cXSd3VmSwHigwBn8hjLYK_Cu7B53DEZUQ&s',
     keySign: 'Thickened red blistered curled foliage',
     category: 'Foliar Fungus',
     colorSignature: { curledRed: 0.65, chlorosis: 0.20, darkNecrosis: 0.10, whiteMold: 0.05 }
@@ -792,7 +792,10 @@ export default function LeafDiseaseDetector({ onApplyDosage, selectedProductId }
                         flexShrink: 0,
                         backgroundColor: '#eee'
                       }}
-                      onError={(e) => { e.currentTarget.style.display = 'none'; }}
+                      onError={(e) => {
+                        e.currentTarget.onerror = null;
+                        e.currentTarget.src = '/apple-scab.webp';
+                      }}
                     />
                     <div style={{ minWidth: 0, flex: 1 }}>
                       <div style={{
