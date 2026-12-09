@@ -195,7 +195,7 @@ export const products = [
     diseases: ["Root Rot", "Wilt", "Damping Off"],
     benefits: "20% discount on print price.  Eco-friendly biological control with no chemical residues.",
     composition: "Trichoderma Viride",
-    image: "https://www.farmersstop.com/cdn/shop/files/35963201716307_360x480.png?v=1748675031",
+    image: "/filpostar.webp",
   },
   {
     id: 19,
@@ -658,7 +658,7 @@ export const products = [
     diseases: ["Aphids", "Whiteflies", "Thrips", "Jassids"],
     benefits: "20% discount on print price. High systemic translocation ensuring thorough plant protection.",
     composition: "Systemic Insecticide Formulation",
-    image: "https://hronline.groupindogulf.com/up_imgs/product/pro_img_166.jpg",
+    image: "/alika.png",
   },
 ];
 

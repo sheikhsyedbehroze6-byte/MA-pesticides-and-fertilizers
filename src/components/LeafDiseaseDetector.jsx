@@ -681,8 +681,8 @@ export default function LeafDiseaseDetector({ onApplyDosage, selectedProductId }
                     gap: '6px',
                     padding: '9px 14px',
                     borderRadius: '8px',
-                    border: '1px solid rgba(23, 25, 28, 0.15)',
-                    backgroundColor: '#ffffff',
+                    border: '1px solid var(--border-color)',
+                    backgroundColor: 'var(--surface-elevated-white)',
                     color: 'var(--color-ink-black)',
                     cursor: 'pointer',
                     fontSize: '13px',
@@ -703,8 +703,8 @@ export default function LeafDiseaseDetector({ onApplyDosage, selectedProductId }
                     gap: '6px',
                     padding: '9px 14px',
                     borderRadius: '8px',
-                    border: '1px solid rgba(23, 25, 28, 0.15)',
-                    backgroundColor: '#ffffff',
+                    border: '1px solid var(--border-color)',
+                    backgroundColor: 'var(--surface-elevated-white)',
                     color: 'var(--color-ink-black)',
                     cursor: 'pointer',
                     fontSize: '13px',
@@ -773,8 +773,8 @@ export default function LeafDiseaseDetector({ onApplyDosage, selectedProductId }
                       borderRadius: '10px',
                       border: isSelected
                         ? '1.5px solid var(--color-pine-green)'
-                        : '1px solid rgba(23, 25, 28, 0.08)',
-                      backgroundColor: isSelected ? 'rgba(26, 67, 46, 0.06)' : '#ffffff',
+                        : '1px solid var(--border-color)',
+                      backgroundColor: isSelected ? 'var(--color-sage-tint)' : 'var(--surface-elevated-white)',
                       textAlign: 'left',
                       cursor: 'pointer',
                       transition: 'all 0.15s ease'
@@ -919,8 +919,8 @@ export default function LeafDiseaseDetector({ onApplyDosage, selectedProductId }
               marginBottom: '16px',
               padding: '10px 12px',
               borderRadius: '8px',
-              backgroundColor: '#ffffff',
-              border: '1px solid rgba(23, 25, 28, 0.06)'
+              backgroundColor: 'var(--surface-elevated-white)',
+              border: '1px solid var(--border-color)'
             }}>
               <span style={{ fontWeight: 600, color: 'var(--color-slate-gray)' }}>Symptoms: </span>
               {selectedDisease?.symptoms}
@@ -928,7 +928,7 @@ export default function LeafDiseaseDetector({ onApplyDosage, selectedProductId }
 
             {/* Prescription Box */}
             <div style={{
-              backgroundColor: '#ffffff',
+              backgroundColor: 'var(--surface-elevated-white)',
               border: '1px solid rgba(26, 67, 46, 0.2)',
               borderRadius: '10px',
               padding: '14px',
