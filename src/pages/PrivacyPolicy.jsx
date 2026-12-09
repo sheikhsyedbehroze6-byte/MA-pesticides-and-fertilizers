@@ -370,7 +370,7 @@ export default function PrivacyPolicy() {
                 Your data on this device
               </h2>
             </div>
-            <div style={{ display: 'flex', gap: '10px' }}>
+            <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
               <button
                 onClick={handleExportMyData}
                 className="pill-button-filled pill-button-sm"

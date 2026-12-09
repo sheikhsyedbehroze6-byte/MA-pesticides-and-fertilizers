@@ -800,6 +800,10 @@ button, input, select, textarea {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
   height: 72px;
 }
 
@@ -1623,13 +1627,13 @@ button, input, select, textarea {
   padding: 2rem;
 }
 
-/* Compact desktop nav on standard laptops & tablets (993px to 1360px) */
-@media (min-width: 993px) and (max-width: 1360px) {
+/* Compact desktop nav on standard laptops & tablets (993px to 1520px) */
+@media (min-width: 993px) and (max-width: 1520px) {
   .nav-links-list {
-    gap: clamp(2px, 0.5vw, 8px) !important;
+    gap: clamp(2px, 0.6vw, 10px) !important;
   }
   .nav-link-item {
-    padding: 6px 9px !important;
+    padding: 6px 10px !important;
     font-size: 13.5px !important;
   }
   .header-actions {
@@ -1644,14 +1648,17 @@ button, input, select, textarea {
   }
 }
 
-/* Tighter desktop nav at 993px–1140px (iPad landscape / 1024px laptops) */
-@media (min-width: 993px) and (max-width: 1140px) {
+/* Tighter desktop nav at 993px–1290px (iPad landscape / 1024px–1280px laptops) */
+@media (min-width: 993px) and (max-width: 1290px) {
+  .steep-header .page-container {
+    padding: 0 16px !important;
+  }
   .brand-title {
-    font-size: 16.5px !important;
+    font-size: 16px !important;
   }
   .brand-logo-icon {
-    width: 34px !important;
-    height: 34px !important;
+    width: 32px !important;
+    height: 32px !important;
   }
   .nav-links-list {
     gap: 1px !important;
@@ -1661,9 +1668,9 @@ button, input, select, textarea {
     font-size: 12.5px !important;
   }
   .header-safety-badge {
-    padding: 0 9px !important;
-    width: 36px;
-    height: 36px !important;
+    padding: 0 8px !important;
+    width: 34px;
+    height: 34px !important;
   }
   .header-safety-badge span:last-child {
     display: none !important;
